@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ehoondev.github.io/year-end-tax-calc/sitemap.xml
